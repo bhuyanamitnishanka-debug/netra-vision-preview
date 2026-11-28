@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Non-clinical visual interface toy for the Netra Vision demo.">
+    <title>Vision Lab · Netra Vision Demo</title>
+    <link rel="stylesheet" href="../css/theme.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <script src="../js/storage.js" defer></script>
+    <script src="../js/app.js" defer></script>
+  </head>
+  <body data-page="inner">
+    <header class="page-shell demo-header">
+      <a class="demo-brand" href="../index.html"><span aria-hidden="true">◉</span>Netra Vision · Demo</a>
+      <nav class="demo-header-links" aria-label="Primary">
+        <a href="dashboard.html">Dashboard</a><a href="vision-lab.html" aria-current="page">Vision Lab</a><a href="ai-analysis.html">AI Analysis</a><a href="doctors.html">Doctors</a><a href="tele-clinic.html">Tele-Clinic</a><a href="store.html">Store <span class="cart-count" data-cart-count>0</span></a>
+      </nav>
+    </header>
+    <nav class="page-shell demo-navigation" aria-label="Demo pages">
+      <div class="demo-links"><a href="../index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="vision-lab.html">Vision Lab</a><a href="ai-analysis.html">AI Analysis</a><a href="doctors.html">Doctors</a><a href="tele-clinic.html">Tele-Clinic</a><a href="store.html">Store</a></div>
+      <form class="site-search" data-site-search-form role="search"><label class="sr-only" for="site-search">Search demo pages</label><input id="site-search" type="search" data-site-search placeholder="Search pages…" autocomplete="off"><button type="submit">Search</button><div class="search-results" data-search-results hidden></div></form>
+    </nav>
+    <main class="page-shell">
+      <h1 class="page-title">Vision Lab</h1>
+      <p class="page-lead">A couple of playful interface controls, not vision screening. Results are not measurements and must not be used to assess eyesight or eye strain.</p>
+      <div class="demo-grid">
+        <section class="demo-card">
+          <h2>Letter display toy</h2>
+          <p>Change the decorative letter. This is not a Snellen chart, eye test, or assessment.</p>
+          <div id="demo-letter" aria-live="polite" style="padding:18px;text-align:center;font-size:72px;font-weight:800;color:var(--demo-blue)">E</div>
+          <button class="demo-button" type="button" data-change-letter>Change decorative letter</button>
+        </section>
+        <section class="demo-card">
+          <h2>Comfort preference control</h2>
+          <p>Move the slider to preview a UI value only. It does not measure symptoms or calculate a health score.</p>
+          <label class="demo-label" for="comfort-demo">Display sample value: <output id="comfort-value">5</output></label>
+          <input id="comfort-demo" type="range" min="1" max="10" value="5">
+          <div id="comfort-output" class="demo-output" aria-live="polite">Demo control value: 5 / 10. Not a clinical score.</div>
+        </section>
+      </div>
+      <p class="demo-notice">No cameras, uploads, AI analysis, or health measurements are used on this page.</p>
+      <p class="storage-status" data-storage-status aria-live="polite"></p>
+    </main>
+    <footer class="page-shell demo-footer"><span>Static demo · No backend</span><a href="../index.html">Return to the preview home</a></footer>
+  </body>
+</html>

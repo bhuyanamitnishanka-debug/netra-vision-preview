@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Non-commerce sample catalog with a LocalStorage-only demo cart.">
+    <title>Store · Netra Vision Demo</title>
+    <link rel="stylesheet" href="../css/theme.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <script src="../js/storage.js" defer></script>
+    <script src="../js/app.js" defer></script>
+  </head>
+  <body data-page="inner">
+    <header class="page-shell demo-header">
+      <a class="demo-brand" href="../index.html"><span aria-hidden="true">◉</span>Netra Vision · Demo</a>
+      <nav class="demo-header-links" aria-label="Primary">
+        <a href="dashboard.html">Dashboard</a><a href="vision-lab.html">Vision Lab</a><a href="ai-analysis.html">AI Analysis</a><a href="doctors.html">Doctors</a><a href="tele-clinic.html">Tele-Clinic</a><a href="store.html" aria-current="page">Store <span class="cart-count" data-cart-count>0</span></a>
+      </nav>
+    </header>
+    <nav class="page-shell demo-navigation" aria-label="Demo pages">
+      <div class="demo-links"><a href="../index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="vision-lab.html">Vision Lab</a><a href="ai-analysis.html">AI Analysis</a><a href="doctors.html">Doctors</a><a href="tele-clinic.html">Tele-Clinic</a><a href="store.html">Store</a></div>
+      <form class="site-search" data-site-search-form role="search"><label class="sr-only" for="site-search">Search demo pages</label><input id="site-search" type="search" data-site-search placeholder="Search pages…" autocomplete="off"><button type="submit">Search</button><div class="search-results" data-search-results hidden></div></form>
+    </nav>
+    <main class="page-shell">
+      <h1 class="page-title">Sample Catalog</h1>
+      <p class="page-lead">Generic fictional items demonstrate a cart interaction only. No products, medical supplies, prices, checkout, or orders are offered.</p>
+      <div class="demo-grid">
+        <article class="demo-card">
+          <span class="card-label">Fictional sample item</span>
+          <h2>Desk accessory · Sample A</h2>
+          <p>Neutral placeholder for a future catalog card.</p>
+          <button class="demo-button" type="button" data-add-to-cart="sample-a" data-product-name="Desk accessory · Sample A">Add to demo cart</button>
+        </article>
+        <article class="demo-card">
+          <span class="card-label">Fictional sample item</span>
+          <h2>Travel accessory · Sample B</h2>
+          <p>Neutral placeholder for a future catalog card.</p>
+          <button class="demo-button" type="button" data-add-to-cart="sample-b" data-product-name="Travel accessory · Sample B">Add to demo cart</button>
+        </article>
+      </div>
+      <section class="demo-card">
+        <h2>Demo cart · <span data-cart-count>0</span> items</h2>
+        <p>Cart entries are stored in this browser only. They are not purchases and are not sent anywhere.</p>
+        <ul class="demo-list" data-cart-list></ul>
+        <p class="storage-status" data-storage-status aria-live="polite"></p>
+      </section>
+      <p class="demo-notice">No checkout or payment functionality exists in this static concept.</p>
+    </main>
+    <footer class="page-shell demo-footer"><span>Static demo · No backend</span><a href="../index.html">Return to the preview home</a></footer>
+  </body>
+</html>

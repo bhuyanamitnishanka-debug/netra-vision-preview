@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Synthetic provider cards with local-only demonstration booking controls.">
+    <title>Doctors · Netra Vision Demo</title>
+    <link rel="stylesheet" href="../css/theme.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <script src="../js/storage.js" defer></script>
+    <script src="../js/app.js" defer></script>
+  </head>
+  <body data-page="inner">
+    <header class="page-shell demo-header">
+      <a class="demo-brand" href="../index.html"><span aria-hidden="true">◉</span>Netra Vision · Demo</a>
+      <nav class="demo-header-links" aria-label="Primary">
+        <a href="dashboard.html">Dashboard</a><a href="vision-lab.html">Vision Lab</a><a href="ai-analysis.html">AI Analysis</a><a href="doctors.html" aria-current="page">Doctors</a><a href="tele-clinic.html">Tele-Clinic</a><a href="store.html">Store <span class="cart-count" data-cart-count>0</span></a>
+      </nav>
+    </header>
+    <nav class="page-shell demo-navigation" aria-label="Demo pages">
+      <div class="demo-links"><a href="../index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="vision-lab.html">Vision Lab</a><a href="ai-analysis.html">AI Analysis</a><a href="doctors.html">Doctors</a><a href="tele-clinic.html">Tele-Clinic</a><a href="store.html">Store</a></div>
+      <form class="site-search" data-site-search-form role="search"><label class="sr-only" for="site-search">Search demo pages</label><input id="site-search" type="search" data-site-search placeholder="Search pages…" autocomplete="off"><button type="submit">Search</button><div class="search-results" data-search-results hidden></div></form>
+    </nav>
+    <main class="page-shell">
+      <h1 class="page-title">Provider Directory</h1>
+      <p class="page-lead">Synthetic provider cards demonstrate a booking flow. Saving a demo booking only adds a fictional entry to this browser's LocalStorage; it does not contact a provider or make an appointment.</p>
+      <div class="demo-grid">
+        <article class="demo-card" data-provider-card>
+          <span class="card-label">Synthetic demo profile</span>
+          <h2>Sample Provider A</h2>
+          <p>Example specialty label · Not a real provider</p>
+          <label class="demo-label" for="slot-a">Choose a sample time</label>
+          <select class="demo-select" id="slot-a" data-booking-slot><option>Sample slot · Morning</option><option>Sample slot · Afternoon</option><option>Sample slot · Evening</option></select>
+          <button class="demo-button" type="button" data-book-provider="Sample Provider A">Save demo booking</button>
+        </article>
+        <article class="demo-card" data-provider-card>
+          <span class="card-label">Synthetic demo profile</span>
+          <h2>Sample Provider B</h2>
+          <p>Example specialty label · Not a real provider</p>
+          <label class="demo-label" for="slot-b">Choose a sample time</label>
+          <select class="demo-select" id="slot-b" data-booking-slot><option>Sample slot · Morning</option><option>Sample slot · Afternoon</option><option>Sample slot · Evening</option></select>
+          <button class="demo-button" type="button" data-book-provider="Sample Provider B">Save demo booking</button>
+        </article>
+      </div>
+      <section class="demo-card">
+        <h2>Bookings saved in this browser</h2>
+        <ul class="demo-list" data-booking-list></ul>
+        <p class="storage-status" data-storage-status aria-live="polite"></p>
+      </section>
+      <p class="demo-notice">This is not a medical directory. No real clinician is represented, and a saved demo booking is not an appointment or consultation.</p>
+    </main>
+    <footer class="page-shell demo-footer"><span>Static demo · No backend</span><a href="../index.html">Return to the preview home</a></footer>
+  </body>
+</html>
