@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Static tele-clinic layout concept with no live communications.">
+    <title>Tele-Clinic · Netra Vision Demo</title>
+    <link rel="stylesheet" href="../css/theme.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <script src="../js/storage.js" defer></script>
+    <script src="../js/app.js" defer></script>
+  </head>
+  <body data-page="inner">
+    <header class="page-shell demo-header">
+      <a class="demo-brand" href="../index.html"><span aria-hidden="true">◉</span>Netra Vision · Demo</a>
+      <nav class="demo-header-links" aria-label="Primary">
+        <a href="dashboard.html">Dashboard</a><a href="vision-lab.html">Vision Lab</a><a href="ai-analysis.html">AI Analysis</a><a href="doctors.html">Doctors</a><a href="tele-clinic.html" aria-current="page">Tele-Clinic</a><a href="store.html">Store <span class="cart-count" data-cart-count>0</span></a>
+      </nav>
+    </header>
+    <nav class="page-shell demo-navigation" aria-label="Demo pages">
+      <div class="demo-links"><a href="../index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="vision-lab.html">Vision Lab</a><a href="ai-analysis.html">AI Analysis</a><a href="doctors.html">Doctors</a><a href="tele-clinic.html">Tele-Clinic</a><a href="store.html">Store</a></div>
+      <form class="site-search" data-site-search-form role="search"><label class="sr-only" for="site-search">Search demo pages</label><input id="site-search" type="search" data-site-search placeholder="Search pages…" autocomplete="off"><button type="submit">Search</button><div class="search-results" data-search-results hidden></div></form>
+    </nav>
+    <main class="page-shell">
+      <h1 class="page-title">Tele-Clinic · Layout Preview</h1>
+      <p class="page-lead">A static mock-up of a remote consultation workspace. There is no video, audio, chat submission, appointment scheduling, or clinician connection.</p>
+      <div class="demo-grid">
+        <section class="demo-card"><h2>Consultation window</h2><div class="demo-output" style="display:grid;min-height:180px;place-items:center">Video area · Not connected</div><p>Media devices are not accessed by this page.</p></section>
+        <section class="demo-card"><h2>Session notes area</h2><p>Text entry and messaging are disabled in this public demonstration. No personal or health details should be entered here.</p><div class="demo-output">No active session. No messages are sent or stored.</div><p><a class="demo-button" href="doctors.html">Explore fictional provider booking demo</a></p></section>
+      </div>
+      <p class="demo-notice">No actual appointment or medical consultation is available through this preview.</p>
+      <p class="storage-status" data-storage-status aria-live="polite"></p>
+    </main>
+    <footer class="page-shell demo-footer"><span>Static demo · No backend</span><a href="../index.html">Return to the preview home</a></footer>
+  </body>
+</html>

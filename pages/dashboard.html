@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A static, fictional Netra Vision dashboard concept.">
+    <title>Dashboard · Netra Vision Demo</title>
+    <link rel="stylesheet" href="../css/theme.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <script src="../js/storage.js" defer></script>
+    <script src="../js/app.js" defer></script>
+  </head>
+  <body data-page="inner">
+    <header class="page-shell demo-header">
+      <a class="demo-brand" href="../index.html"><span aria-hidden="true">◉</span>Netra Vision · Demo</a>
+      <nav class="demo-header-links" aria-label="Primary">
+        <a href="dashboard.html" aria-current="page">Dashboard</a><a href="vision-lab.html">Vision Lab</a><a href="ai-analysis.html">AI Analysis</a><a href="doctors.html">Doctors</a><a href="tele-clinic.html">Tele-Clinic</a><a href="store.html">Store <span class="cart-count" data-cart-count>0</span></a>
+      </nav>
+    </header>
+    <nav class="page-shell demo-navigation" aria-label="Demo pages">
+      <div class="demo-links"><a href="../index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="vision-lab.html">Vision Lab</a><a href="ai-analysis.html">AI Analysis</a><a href="doctors.html">Doctors</a><a href="tele-clinic.html">Tele-Clinic</a><a href="store.html">Store</a></div>
+      <form class="site-search" data-site-search-form role="search"><label class="sr-only" for="site-search">Search demo pages</label><input id="site-search" type="search" data-site-search placeholder="Search pages…" autocomplete="off"><button type="submit">Search</button><div class="search-results" data-search-results hidden></div></form>
+    </nav>
+    <main class="page-shell">
+      <h1 class="page-title">Executive Dashboard</h1>
+      <p class="page-lead">A static layout preview with fictional sample counters. These values do not represent platform activity or real people.</p>
+      <div class="demo-stats" aria-label="Fictional dashboard metrics">
+        <div class="demo-stat"><strong>—</strong><span>Sample patients · not connected</span></div>
+        <div class="demo-stat"><strong>—</strong><span>Sample providers · not connected</span></div>
+        <div class="demo-stat"><strong>—</strong><span>Sample sessions · not connected</span></div>
+        <div class="demo-stat"><strong data-booking-total>0</strong><span>Demo bookings saved here</span></div>
+      </div>
+      <div class="demo-grid">
+        <section class="demo-card"><h2>Interface preview</h2><p>This panel demonstrates where summary cards could appear in a future product. There is no analytics source or live activity feed.</p><progress value="60" max="100" aria-label="Decorative progress bar"></progress><p>Decorative progress indicator</p></section>
+        <section class="demo-card"><h2>Local demo bookings</h2><p>Bookings created on the Doctors page appear here in this browser only.</p><ul class="demo-list" data-booking-list></ul><p class="storage-status" data-storage-status aria-live="polite"></p></section>
+      </div>
+      <p class="demo-notice">Concept preview only. No patient records, clinician accounts, or actual service metrics are present.</p>
+    </main>
+    <footer class="page-shell demo-footer"><span>Static demo · No backend</span><a href="../index.html">Return to the preview home</a></footer>
+  </body>
+</html>
